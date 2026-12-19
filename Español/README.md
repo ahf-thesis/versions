@@ -1,3 +1,5 @@
 # Español
 
-La versión en español de la tesis se publicará en esta carpeta.
+[Tesis completa (PDF)](thesis-es.pdf).
+
+[Otros idiomas](../README.md).

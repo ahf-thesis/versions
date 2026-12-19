@@ -1,3 +1,5 @@
 # Português
 
-A versão em português da tese será disponibilizada nesta pasta.
+[Tese completa (PDF)](thesis-pt.pdf).
+
+[Outros idiomas](../README.md).
