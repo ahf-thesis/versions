@@ -2,4 +2,4 @@
 
 [Doctoral thesis (PDF)](Oficial%20Thesis%20Allan%20Herison%20Ferreira.pdf).
 
-[Other languages](../README.md).
+[Repository index](../README.md).
